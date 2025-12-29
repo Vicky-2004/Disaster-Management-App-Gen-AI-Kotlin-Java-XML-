@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- ImageView for the alert dialog image -->
+    <ImageView
+        android:id="@+id/alertImage"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:src="@drawable/cloudburstyes"
+        android:scaleType="centerCrop"/>
+
+    <!-- TextView for the message -->
+    <TextView
+        android:id="@+id/alertMessage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Message"
+        android:textSize="18sp"
+        android:padding="10dp"
+        android:textColor="@android:color/black" />
+
+    <!-- Buttons will be part of the AlertDialog itself -->
+
+</LinearLayout>

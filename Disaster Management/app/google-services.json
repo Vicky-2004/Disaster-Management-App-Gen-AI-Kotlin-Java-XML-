@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "46630491709",
+    "firebase_url": "https://disaster-management-ade33-default-rtdb.firebaseio.com",
+    "project_id": "disaster-management-ade33",
+    "storage_bucket": "disaster-management-ade33.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:46630491709:android:271a7a42c6cb6745f3bc54",
+        "android_client_info": {
+          "package_name": "com.example.diastermanagementapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAavaaunpI7srlxoNQrJ2PveeRJ1jp4WFo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
